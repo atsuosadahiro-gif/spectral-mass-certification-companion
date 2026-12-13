@@ -16,6 +16,6 @@ We study discrimination of unknown probability measures carrying a specified mas
 - `DIRAC-P1-v1.0.0-SOURCE.zip` — author-approved LaTeX source archive (main.tex only).
 - `SHA256SUMS` — hashes of these two local files.
 
-This is a manuscript archive, not a computational reproducibility package. The public Hexagon files have not been independently retrieved and byte-compared to these files. The source and local PDF were checked for build and rendering consistency; this is not formal proof verification or independent expert peer review. Historical priority has not been established.
+This is a manuscript archive, not a computational reproducibility package. The public Hexagon v1 source archive contains a byte-identical `main.tex`. The PDF and ZIP files differ at the byte level from the local files. Across all 15 pages, the only difference in the extracted PDF text after whitespace normalization was the additional identifier `hexagon:2612.01533v1` on page 1. The source and local PDF were checked for build and rendering consistency; this is not formal proof verification or independent expert peer review. Historical priority has not been established.
 
 The manuscript is primarily AI-generated, using ChatGPT and Python as described in its declarations. No funding or competing interests were declared. The manuscript and its LaTeX source are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) subject to the author's final approval of this deposit.
